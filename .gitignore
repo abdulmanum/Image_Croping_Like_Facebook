@@ -13,3 +13,32 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# ---- Build caches ----
+.gradle/
+.kotlin/
+build/
+Pods/
+node_modules/
+dist/
+.next/
+
+# ---- Store listing screenshots & videos (kept local, not uploaded) ----
+screenshots/
+store-assets/
+store_assets/
+playstore/
+appstore/
+fastlane/screenshots/
+fastlane/metadata/
+Screenshot*.png
+*.mp4
+*.mov
+*.avi
+!**/src/**/*.mp4
+!**/src/**/*.mov
+
+
+# Signing keys: never upload (public repo)
+*.jks
+*.keystore
